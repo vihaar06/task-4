@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Product Listing</h2>
+
+<select onchange="filterProducts(this.value)">
+    <option value="all">All</option>
+    <option value="tech">Tech</option>
+    <option value="fashion">Fashion</option>
+</select>
+
+<select onchange="sortProducts(this.value)">
+    <option value="price">Sort by Price</option>
+    <option value="rating">Sort by Rating</option>
+</select>
+
+<div id="productList" class="grid"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
